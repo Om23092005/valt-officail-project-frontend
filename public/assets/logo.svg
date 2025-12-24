@@ -1,0 +1,27 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- V -->
+  <path d="M8 8 L16 32 L24 8" stroke="url(#goldGradient)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- A -->
+  <path d="M32 32 L40 8 L48 32 M36 20 L44 20" stroke="url(#goldGradient)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- L -->
+  <path d="M56 8 L56 32 L68 32" stroke="url(#goldGradient)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- T -->
+  <path d="M76 8 L92 8 M84 8 L84 32" stroke="url(#goldGradient)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- IX -->
+  <text x="100" y="28" font-family="Nasalization, Arial, sans-serif" font-size="16" font-weight="bold" fill="url(#goldGradient)">XI</text>
+  
+  <!-- Futuristic accent lines -->
+  <line x1="0" y1="36" x2="120" y2="36" stroke="url(#goldGradient)" stroke-width="1" opacity="0.6"/>
+  <line x1="0" y1="4" x2="120" y2="4" stroke="url(#goldGradient)" stroke-width="1" opacity="0.3"/>
+</svg>
